@@ -1198,7 +1198,7 @@
     <div class="section-title">Work <span>Experience</span></div>
   </div>
   <div class="timeline">
-   <div class="timeline-item">
+<div class="timeline-item">
   <div class="timeline-dot"></div>
   <div class="ti-date">June 2026</div>
   <div class="ti-badge">■ LATEST ENTRY</div>
@@ -1212,8 +1212,20 @@
 
 <div class="timeline-item">
   <div class="timeline-dot"></div>
+  <div class="ti-date">June 2026</div>
+  <div class="ti-badge">■ TRAINING</div>
+  <div class="ti-company">Elevance Skills</div>
+  <div class="ti-role">Cybersecurity Training &amp; Real-Time Project</div>
+  <ul class="ti-points">
+    <li>Completed online training in cybersecurity</li>
+    <li>Completed real-time project training: Learn to Hack Real-Time Web Application</li>
+  </ul>
+</div>
+
+<div class="timeline-item">
+  <div class="timeline-dot"></div>
   <div class="ti-date">June 2025</div>
-  <div class="ti-badge">■ ACTIVE ENTRY</div>
+  <div class="ti-badge">■ COMPLETED</div>
   <div class="ti-company">Schwing Stetter India Pvt. Ltd.</div>
   <div class="ti-role">Networking Intern</div>
   <ul class="ti-points">
@@ -1258,6 +1270,27 @@
   </div>
 
   <div class="cert-row fade-in">
+    <div class="cert-badge">
+      <div class="cert-badge-icon">🏆</div>
+      <div class="cert-badge-text">
+        <div class="cert-badge-name">Certificate of Merit — AI Hackathon</div>
+        <div class="cert-badge-issuer">TCS iON · Oct 2026</div>
+      </div>
+    </div>
+    <div class="cert-badge">
+      <div class="cert-badge-icon">🐍</div>
+      <div class="cert-badge-text">
+        <div class="cert-badge-name">Python for Data Science &amp; AI Applications (E-SDP)</div>
+        <div class="cert-badge-issuer">MSME, CITD Chennai · Jul–Sep 2026</div>
+      </div>
+    </div>
+    <div class="cert-badge">
+      <div class="cert-badge-icon">🛡️</div>
+      <div class="cert-badge-text">
+        <div class="cert-badge-name">Cybersecurity Training</div>
+        <div class="cert-badge-issuer">Elevance Skills · Jun 2026</div>
+      </div>
+    </div>
     <div class="cert-badge">
       <div class="cert-badge-icon">🎓</div>
       <div class="cert-badge-text">
@@ -1362,7 +1395,6 @@ const skills = [
   { name: 'Wireshark', level: 80, tag: 'PACKET ANALYSIS', color: 'cyan', icon: '🦈' },
   { name: 'Ethical Hacking', level: 78, tag: 'SECURITY', color: 'amber', icon: '🔓' },
   { name: 'HTML / CSS', level: 84, tag: 'WEB DEV', color: 'green', icon: '🖥' },
-  { name: 'Scapy', level: 75, tag: 'NETWORK TOOL', color: 'cyan', icon: '📡' },
   { name: 'IDS / IPS', level: 72, tag: 'DEFENSE', color: 'amber', icon: '🛡' },
   { name: 'Security Tools', level: 80, tag: 'TOOLKIT', color: 'amber', icon: '⚙️' },
 ];
@@ -1379,8 +1411,8 @@ const projects = [
   {
     icon: '📡',
     title: 'Advanced Network Sniffer',
-    desc: 'Packet capture tool built with Python and Scapy for real-time network traffic monitoring. Implements deep packet inspection for protocol, payload, IP, port, and protocol filtering.',
-    tags: [['Python', 'green'], ['Scapy', 'cyan'], ['DPI', 'amber']],
+    desc: 'Packet capture tool built with Python for real-time network traffic monitoring. Implements deep packet inspection for protocol, payload, IP, port, and protocol filtering.',
+    tags: [['Python', 'green'], ['Networking', 'cyan'], ['DPI', 'amber']],
     status: 'ACTIVE',
     gh: 'https://github.com/priyan250806',
   },
@@ -1570,9 +1602,9 @@ document.querySelectorAll('.fade-in, .timeline-item, .project-card').forEach(el 
 // ===================== CONTACT TERMINAL =====================
 const cmds = {
   help: `Available commands:\n  about      — Who is Priyan?\n  skills     — Technical skill stack\n  projects   — Project overview\n  contact    — Contact information\n  github     — Open GitHub profile\n  clear      — Clear terminal\n  status     — System status`,
-  about:`Priyan N is a B.E. CSE (Cyber Security) student at SA Engineering College,Chennai. Passionate about ethical hacking, network security, and building practical cybersecurity tools. Has completed internships at CodeAlpha and Schwing Stetter. Currently seeking full-time internship opportunities.`,
+  about:`Priyan N is a B.E. CSE (Cyber Security) student at SA Engineering College,Chennai. Passionate about ethical hacking, network security, and building practical cybersecurity tools. Has completed internships at CodeAlpha and Schwing Stetter, and won a Merit position in the TCS iON AI Hackathon. Currently seeking internship opportunities.`,
   skills: `▸ Kali Linux     ████████████████████ 88%\n▸ Networking     ██████████████████░░ 85%\n▸ Python         ████████████████░░░░ 82%\n▸ HTML/CSS       ████████████████░░░░ 84%\n▸ Wireshark      ████████████████░░░░ 80%\n▸ Ethical Hacking ███████████████░░░░ 78%`,
-  projects: `1. Phishing Awareness Platform — HTML/CSS/Security\n2. Advanced Network Sniffer — Python/Scapy\n3. Network IDS — Python/Networking\n4. Audio Capturing Web Tool — Linux/Web API`,
+  projects: `1. Phishing Awareness Platform — HTML/CSS/Security\n2. Advanced Network Sniffer — Python\n3. Network IDS — Python/Networking\n4. Audio Capturing Web Tool — Linux/Web API`,
   contact: `📧 priyan250806@gmail.com\n📱 +91 6380909399\n📍 Chennai, India\n🐙 github.com/priyan250806\n💼 linkedin.com/in/priyan-n-a73a44357`,
   github: `Opening GitHub profile...`,
   status: `SYSTEM STATUS\n  CPU:      ████████ 23%\n  MEM:      ██████░░ 68%\n  NETWORK:  ONLINE\n  SECURITY: ARMED\n  UPTIME:   ${Math.floor(Math.random()*9999)} hours`,
